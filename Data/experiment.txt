@@ -1,0 +1,5 @@
+Flood damage is covered. 
+ 
+Rat bite damage is excluded. 
+ 
+Zero Depreciation is included. 

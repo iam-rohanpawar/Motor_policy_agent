@@ -1,0 +1,10 @@
+{
+    "insurer": "Unknown",
+    "policy_number": "UNK1234567890",
+    "vehicle_number": "ABCDEF000",
+    "idv": "10000",
+    "ncb": false,
+    "addons": [
+        "Zero Depreciation"
+    ]
+}
